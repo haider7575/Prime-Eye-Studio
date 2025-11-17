@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prime Eye Studio - Premium Eyewear</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand logo-brand" href="#">
+                <img src="images/logo/primelogo-.png" width="90px" height="90px" alt="Prime Eye Studio Logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#men">Men's</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#women">Women's</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#sunglasses">Sunglasses</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#lenses">Contact Lenses</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#reviews">Reviews</a></li>
+                </ul>
+                <!-- Theme Toggle
+                <button class="theme-toggle ms-3" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button> -->
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Banner Slider -->
+    <section id="home" class="hero-section">
+        <div class="hero-slider">
+            <!-- Slide 1 -->
+            <div class="hero-slide active">
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <div class="container">
+                        <div class="row align-items-center">
+                            <div class="col-lg-6">
+                                <h1 class="hero-title fade-in-up">Discover Premium Eyewear</h1>
+                                <p class="hero-subtitle fade-in-up delay-1">Elevate your style with our exclusive collection</p>
+                                <a href="#men" class="btn btn-primary btn-lg fade-in-up delay-2">Shop Now</a>
+                            </div>
+                            <div class="col-lg-6">
+                                <img src="https://images.unsplash.com/photo-1574258495973-f010dfbb5371?w=800&h=600&fit=crop" alt="Trending Glasses" class="hero-image fade-in">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Slide 2 -->
+            <div class="hero-slide">
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <div class="container">
+                        <div class="row align-items-center">
+                            <div class="col-lg-6">
+                                <h1 class="hero-title fade-in-up">New Women's Collection</h1>
+                                <p class="hero-subtitle fade-in-up delay-1">Elegance meets sophistication</p>
+                                <a href="#women" class="btn btn-primary btn-lg fade-in-up delay-2">Explore Collection</a>
+                            </div>
+                            <div class="col-lg-6">
+                                <img src="https://images.unsplash.com/photo-1473496169904-658ba7c44d8a?w=800&h=600&fit=crop" alt="Women's Glasses" class="hero-image fade-in">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Slide 3 -->
+            <div class="hero-slide">
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <div class="container">
+                        <div class="row align-items-center">
+                            <div class="col-lg-6">
+                                <h1 class="hero-title fade-in-up">Trending Sunglasses</h1>
+                                <p class="hero-subtitle fade-in-up delay-1">UV protection with unmatched style</p>
+                                <a href="#sunglasses" class="btn btn-primary btn-lg fade-in-up delay-2">View Sunglasses</a>
+                            </div>
+                            <div class="col-lg-6">
+                                <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=800&h=600&fit=crop" alt="Sunglasses" class="hero-image fade-in">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Slider Controls -->
+        <button class="slider-control prev" id="prevSlide"><i class="fas fa-chevron-left"></i></button>
+        <button class="slider-control next" id="nextSlide"><i class="fas fa-chevron-right"></i></button>
+        
+        <!-- Slider Indicators -->
+        <div class="slider-indicators">
+            <span class="indicator active" data-slide="0"></span>
+            <span class="indicator" data-slide="1"></span>
+            <span class="indicator" data-slide="2"></span>
+        </div>
+    </section>
+
+    <!-- Men's Collection -->
+    <section id="men" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Men's Collection</h2>
+                <p class="section-subtitle">Stylish frames for the modern gentleman</p>
+            </div>
+            <div class="row g-4">
+                <!-- Product 1 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1577803645773-f96470509666?w=500&h=400&fit=crop" alt="Men's Frame 1">
+                            <div class="product-overlay">
+                                <button class="btn btn-primary checkout-btn" data-product="Classic Black Frame - Men">
+                                    <i class="fas fa-shopping-cart"></i> Checkout
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-name">Classic Black Frame</h5>
+                            <p class="product-price">$129.99</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1556306535-0f09a537f0a3?w=500&h=400&fit=crop" alt="Men's Frame 2">
+                            <div class="product-overlay">
+                                <button class="btn btn-primary checkout-btn" data-product="Aviator Style - Men">
+                                    <i class="fas fa-shopping-cart"></i> Checkout
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-name">Aviator Style</h5>
+                            <p class="product-price">$149.99</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1622519407650-3df9883f76e8?w=500&h=400&fit=crop" alt="Men's Frame 3">
+                            <div class="product-overlay">
+                                <button class="btn btn-primary checkout-btn" data-product="Modern Rectangular - Men">
+                                    <i class="fas fa-shopping-cart"></i> Checkout
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-name">Modern Rectangular</h5>
+                            <p class="product-price">$139.99</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1591076482161-42ce6da69f67?w=500&h=400&fit=crop" alt="Men's Frame 4">
+                            <div class="product-overlay">
+                                <button class="btn btn-primary checkout-btn" data-product="Premium Titanium - Men">
+                                    <i class="fas fa-shopping-cart"></i> Checkout
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-name">Premium Titanium</h5>
+                            <p class="product-price">$199.99</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Women's Collection -->
+    <section id="women" class="section-padding bg-light-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Women's Collection</h2>
+                <p class="section-subtitle">Premium trending frames for elegant women</p>
+            </div>
+            <div class="row g-4">
+                <!-- Product 1 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1574258495973-f010dfbb5371?w=500&h=400&fit=crop" alt="Women's Frame 1">
+                            <div class="product-overlay">
+                                <button class="btn btn-primary checkout-btn" data-product="Cat Eye Elegance - Women">
+                                    <i class="fas fa-shopping-cart"></i> Checkout
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-name">Cat Eye Elegance</h5>
+                            <p class="product-price">$159.99</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1473496169904-658ba7c44d8a?w=500&h=400&fit=crop" alt="Women's Frame 2">
+                            <div class="product-overlay">
+                                <button class="btn btn-primary checkout-btn" data-product="Rose Gold Premium - Women">
+                                    <i class="fas fa-shopping-cart"></i> Checkout
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-name">Rose Gold Premium</h5>
+                            <p class="product-price">$179.99</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1606326608606-aa0b62935f2b?w=500&h=400&fit=crop" alt="Women's Frame 3">
+                            <div class="product-overlay">
+                                <button class="btn btn-primary checkout-btn" data-product="Vintage Round - Women">
+                                    <i class="fas fa-shopping-cart"></i> Checkout
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-name">Vintage Round</h5>
+                            <p class="product-price">$144.99</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1515955656352-a1fa3ffcd111?w=500&h=400&fit=crop" alt="Women's Frame 4">
+                            <div class="product-overlay">
+                                <button class="btn btn-primary checkout-btn" data-product="Designer Butterfly - Women">
+                                    <i class="fas fa-shopping-cart"></i> Checkout
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-name">Designer Butterfly</h5>
+                            <p class="product-price">$189.99</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending Sunglasses -->
+    <section id="sunglasses" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Trending Sunglasses</h2>
+                <p class="section-subtitle">UV protection meets premium style</p>
+            </div>
+            <div class="row g-4">
+                <!-- Product 1 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=500&h=400&fit=crop" alt="Sunglasses 1">
+                            <div class="product-overlay">
+                                <button class="btn btn-primary checkout-btn" data-product="Classic Aviator Sunglasses">
+                                    <i class="fas fa-shopping-cart"></i> Checkout
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-name">Classic Aviator</h5>
+                            <p class="product-price">$169.99</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=500&h=400&fit=crop" alt="Sunglasses 2">
+                            <div class="product-overlay">
+                                <button class="btn btn-primary checkout-btn" data-product="Wayfarer Style Sunglasses">
+                                    <i class="fas fa-shopping-cart"></i> Checkout
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-name">Wayfarer Style</h5>
+                            <p class="product-price">$154.99</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1508296695146-257a814070b4?w=500&h=400&fit=crop" alt="Sunglasses 3">
+                            <div class="product-overlay">
+                                <button class="btn btn-primary checkout-btn" data-product="Sport Performance Sunglasses">
+                                    <i class="fas fa-shopping-cart"></i> Checkout
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-name">Sport Performance</h5>
+                            <p class="product-price">$184.99</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1577803645773-f96470509666?w=500&h=400&fit=crop" alt="Sunglasses 4">
+                            <div class="product-overlay">
+                                <button class="btn btn-primary checkout-btn" data-product="Round Vintage Sunglasses">
+                                    <i class="fas fa-shopping-cart"></i> Checkout
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-name">Round Vintage</h5>
+                            <p class="product-price">$164.99</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Lenses -->
+    <section id="lenses" class="section-padding bg-light-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contact Lenses</h2>
+                <p class="section-subtitle">Comfort and clarity for your vision</p>
+            </div>
+            <div class="row g-4">
+                <!-- Lens 1 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=500&h=400&fit=crop" alt="Daily Lenses">
+                            <div class="product-overlay">
+                                <button class="btn btn-primary checkout-btn" data-product="Daily Disposable Lenses">
+                                    <i class="fas fa-shopping-cart"></i> Checkout
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-name">Daily Disposable</h5>
+                            <p class="product-price">$49.99</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Lens 2 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1614013215281-db4e58c6f4c1?w=500&h=400&fit=crop" alt="Monthly Lenses">
+                            <div class="product-overlay">
+                                <button class="btn btn-primary checkout-btn" data-product="Monthly Comfort Lenses">
+                                    <i class="fas fa-shopping-cart"></i> Checkout
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-name">Monthly Comfort</h5>
+                            <p class="product-price">$39.99</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Lens 3 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1585076800481-e53b3e726f6d?w=500&h=400&fit=crop" alt="Colored Lenses">
+                            <div class="product-overlay">
+                                <button class="btn btn-primary checkout-btn" data-product="Colored Fashion Lenses">
+                                    <i class="fas fa-shopping-cart"></i> Checkout
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-name">Colored Fashion</h5>
+                            <p class="product-price">$59.99</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Lens 4 -->
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1579541592097-1ca1d5e37e27?w=500&h=400&fit=crop" alt="Toric Lenses">
+                            <div class="product-overlay">
+                                <button class="btn btn-primary checkout-btn" data-product="Toric Astigmatism Lenses">
+                                    <i class="fas fa-shopping-cart"></i> Checkout
+                                </button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h5 class="product-name">Toric Astigmatism</h5>
+                            <p class="product-price">$69.99</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Reviews -->
+    <section id="reviews" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Customer Reviews</h2>
+                <p class="section-subtitle">What our customers say about us</p>
+            </div>
+            <div class="row g-4">
+                <!-- Review 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="review-card">
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="review-text">"Absolutely love my new glasses! The quality is outstanding and the service was exceptional. Highly recommend Prime Eye Studio!"</p>
+                        <div class="review-author">
+                            <img src="https://i.pravatar.cc/100?img=1" alt="Customer">
+                            <div>
+                                <h6>Sarah Johnson</h6>
+                                <p>Verified Buyer</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Review 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="review-card">
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="review-text">"Best eyewear shopping experience ever! The frames are stylish and comfortable. Will definitely shop here again."</p>
+                        <div class="review-author">
+                            <img src="https://i.pravatar.cc/100?img=12" alt="Customer">
+                            <div>
+                                <h6>Michael Chen</h6>
+                                <p>Verified Buyer</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Review 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="review-card">
+                        <div class="review-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="review-text">"Premium quality at great prices! The contact lenses are super comfortable and the delivery was fast. Five stars!"</p>
+                        <div class="review-author">
+                            <img src="https://i.pravatar.cc/100?img=5" alt="Customer">
+                            <div>
+                                <h6>Emma Williams</h6>
+                                <p>Verified Buyer</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding bg-light-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&h=600&fit=crop" alt="About Prime Eye Studio" class="about-image">
+                </div>
+                <div class="col-lg-6">
+                    <div class="about-content">
+                        <h2 class="section-title">About Prime Eye Studio</h2>
+                        <p class="about-text">At Prime Eye Studio, we believe that eyewear is more than just a vision correction tool—it's a fashion statement that reflects your personality and style.</p>
+                        <p class="about-text">With over a decade of experience in the eyewear industry, we curate only the finest collection of frames and lenses from renowned designers and brands worldwide.</p>
+                        <div class="about-features">
+                            <div class="feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Premium Quality Materials</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Expert Eye Care Advice</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Lifetime Warranty</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Fast & Secure Delivery</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5 class="footer-title">
+                        <i class="fas fa-glasses"></i> Prime Eye Studio
+                    </h5>
+                    <p class="footer-text">Your trusted destination for premium eyewear. Quality, style, and comfort in every frame.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6 class="footer-heading">Quick Links</h6>
+                    <ul class="footer-links">
+                        <li><a href="#men">Men's Collection</a></li>
+                        <li><a href="#women">Women's Collection</a></li>
+                        <li><a href="#sunglasses">Sunglasses</a></li>
+                        <li><a href="#lenses">Contact Lenses</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h6 class="footer-heading">Customer Service</h6>
+                    <ul class="footer-links">
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns & Exchange</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h6 class="footer-heading">Contact Us</h6>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Faisalabad, Punjab, Pakistan</li>
+                        <li><i class="fas fa-phone"></i> +92 3281371775</li>
+                        <li><i class="fas fa-envelope"></i> primeeyestudio01@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="footer-divider">
+            <div class="footer-bottom">
+                <p>&copy; 2024 Prime Eye Studio. All rights reserved. Designed with <i class="fas fa-heart"></i></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/923281371775" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
